@@ -1,33 +1,33 @@
 ---
 name: ifixit-repair-guides
-description: Search iFixit for repair guides matching a device model, brand, or category (phone, laptop, desktop, printer, etc.) and return a structured list of guides with title, difficulty level, time required, step count, required tools, replacement parts, and direct guide URL. For any ind
-title: iFixit Search Repair Guides
-  Search iFixit for repair guides by device model, brand, or category and return
-  structured results — title, difficulty, time, step count, tools, parts, and
-  direct guide URL — plus optional full step-by-step instructions with image
-  URLs. Read-only.
+description: Search iFixit for repair guides matching a device model, brand, or category
+  (phone, laptop, desktop, printer, etc.) and return a structured list of guides with
+  title, difficulty level, time required, step count, required tools, replacement
+  parts, and direct guide URL. For any ind
+title: iFixit Search Repair Guides Search iFixit for repair guides by device model,
+  brand, or category and return structured results — title, difficulty, time, step
+  count, tools, parts, and direct guide URL — plus optional full step-by-step instructions
+  with image URLs. Read-only.
 website: ifixit.com
 category: repair
 tags:
-  - repair
-  - guides
-  - diy
-  - electronics
-  - read-only
-  - public-api
+- repair
+- guides
+- diy
+- electronics
+- read-only
+- public-api
 source: 'browserbase: agent-runtime 2026-05-20'
 updated: '2026-05-20'
 recommended_method: api
 alternative_methods:
-  - method: browser
-    rationale: >-
-      iFixit's public site is a thin client over the same `/api/2.0/` endpoints
-      used by this skill. The browser path costs ~10x more (one HTTP round-trip
-      per page vs one for the entire structured envelope) and surfaces no extra
-      data — use only as a backstop if the API is unreachable. Steps + tool list
-      are accessible from the rendered guide page via
-      `window.__INITIAL_STATE__.guide` or the embedded
-      `script[type="application/ld+json"]` block.
+- method: browser
+  rationale: iFixit's public site is a thin client over the same `/api/2.0/` endpoints
+    used by this skill. The browser path costs ~10x more (one HTTP round-trip per
+    page vs one for the entire structured envelope) and surfaces no extra data — use
+    only as a backstop if the API is unreachable. Steps + tool list are accessible
+    from the rendered guide page via `window.__INITIAL_STATE__.guide` or the embedded
+    `script[type="application/ld+json"]` block.
 verified: false
 proxies: false
 ---

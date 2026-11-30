@@ -1,6 +1,9 @@
 ---
 name: knowledge-organization
-description: When the user mentions a notebook, note or document, look where they keep notes before answering or creating anything. That may be Notion, Evernote, a Google Doc, a file in Google Drive, Dropbox or Box, or a local note. Ask one short question when several places are plausible.
+description: When the user mentions a notebook, note or document, look where they
+  keep notes before answering or creating anything. That may be Notion, Evernote,
+  a Google Doc, a file in Google Drive, Dropbox or Box, or a local note. Ask one short
+  question when several places are plausible.
 ---
 # Notes
 

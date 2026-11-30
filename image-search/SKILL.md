@@ -1,6 +1,6 @@
 ---
 name: image-search
-description: Use the bundled CLI to find public images by text query:
+description: 'Use the bundled CLI to find public images by text query:'
 ---
 # Image Search
 
