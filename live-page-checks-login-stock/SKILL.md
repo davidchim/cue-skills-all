@@ -1,6 +1,8 @@
 ---
 name: live-page-checks-login-stock
-description: Treat a logged out page that shows an item as available as unconfirmed stock when the store checks stock only after sign in or at the deploy or checkout step.
+description: Treat a logged out page that shows an item as available as unconfirmed
+  stock when the store checks stock only after sign in or at the deploy or checkout
+  step.
 ---
 # Price and Stock Checks: Logged-In Stock Confirmation
 

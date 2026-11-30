@@ -1,8 +1,12 @@
 ---
 name: last30days
-description: Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check to diagnose broken or missing sources.
-version: "4.6.0"
-argument-hint: 'last30days nvidia earnings reaction | last30days AI video tools | last30days what users want in react'
+description: Research what people actually say about any topic in the last 30 days.
+  Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket,
+  GitHub, and the web. Includes a doctor health check to diagnose broken or missing
+  sources.
+version: 4.6.0
+argument-hint: last30days nvidia earnings reaction | last30days AI video tools | last30days
+  what users want in react
 allowed-tools: Bash, Read, Write, AskUserQuestion, WebSearch
 homepage: https://github.com/mvanhorn/last30days-skill
 repository: https://github.com/mvanhorn/last30days-skill
@@ -11,62 +15,62 @@ license: MIT
 user-invocable: true
 metadata:
   openclaw:
-    emoji: "📰"
+    emoji: 📰
     requires:
       env: []
       optionalEnv:
-        - SCRAPECREATORS_API_KEY
-        - OPENAI_API_KEY
-        - XAI_API_KEY
-        - X_BEARER_TOKEN
-        - OPENROUTER_API_KEY
-        - PERPLEXITY_API_KEY
-        - PARALLEL_API_KEY
-        - BRAVE_API_KEY
-        - APIFY_API_TOKEN
-        - AUTH_TOKEN
-        - CT0
-        - BSKY_HANDLE
-        - BSKY_APP_PASSWORD
-        - TRUTHSOCIAL_TOKEN
-        - XIAOHONGSHU_API_BASE
+      - SCRAPECREATORS_API_KEY
+      - OPENAI_API_KEY
+      - XAI_API_KEY
+      - X_BEARER_TOKEN
+      - OPENROUTER_API_KEY
+      - PERPLEXITY_API_KEY
+      - PARALLEL_API_KEY
+      - BRAVE_API_KEY
+      - APIFY_API_TOKEN
+      - AUTH_TOKEN
+      - CT0
+      - BSKY_HANDLE
+      - BSKY_APP_PASSWORD
+      - TRUTHSOCIAL_TOKEN
+      - XIAOHONGSHU_API_BASE
       bins:
-        - node
-        - python3
+      - node
+      - python3
     primaryEnv: SCRAPECREATORS_API_KEY
     files:
-      - "scripts/*"
-      - "references/*"
+    - scripts/*
+    - references/*
     homepage: https://github.com/mvanhorn/last30days-skill
     tags:
-      - research
-      - deep-research
-      - reddit
-      - x
-      - twitter
-      - youtube
-      - tiktok
-      - instagram
-      - linkedin
-      - hackernews
-      - devto
-      - polymarket
-      - digg
-      - bluesky
-      - truthsocial
-      - xiaohongshu
-      - rednote
-      - trends
-      - recency
-      - news
-      - citations
-      - multi-source
-      - social-media
-      - analysis
-      - web-search
-      - hiring-signals
-      - ai-skill
-      - clawhub
+    - research
+    - deep-research
+    - reddit
+    - x
+    - twitter
+    - youtube
+    - tiktok
+    - instagram
+    - linkedin
+    - hackernews
+    - devto
+    - polymarket
+    - digg
+    - bluesky
+    - truthsocial
+    - xiaohongshu
+    - rednote
+    - trends
+    - recency
+    - news
+    - citations
+    - multi-source
+    - social-media
+    - analysis
+    - web-search
+    - hiring-signals
+    - ai-skill
+    - clawhub
 ---
 ## 本地简化用法 (Rio, 2026-11-26, 用户只发话题, 参数全由 agent 定)
 

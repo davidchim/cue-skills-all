@@ -1,6 +1,7 @@
 ---
 name: live-page-checks
-description: Use this for a current price, stock or availability check on a specific product at a known store, whether the user asks once or a scheduled watch runs it.
+description: Use this for a current price, stock or availability check on a specific
+  product at a known store, whether the user asks once or a scheduled watch runs it.
 ---
 # Price and Stock Checks
 
