@@ -1,6 +1,7 @@
 ---
 name: grok-build
-description: Grok Build 是 xAI 的终端编程助手（coding agent），命令行就是 grok 。读代码库、做计划、改文件、跑命令、开子代理、进 git worktree、接 MCP / 技能 / 插件都能做。
+description: Grok Build 是 xAI 的终端编程助手（coding agent），命令行就是 grok 。读代码库、做计划、改文件、跑命令、开子代理、进
+  git worktree、接 MCP / 技能 / 插件都能做。
 ---
 # Grok Build — xAI 终端编程助手
 

@@ -1,6 +1,9 @@
 ---
 name: geo-sleuth
-description: Geolocate or chronolocate a photo with tool verified reasoning (where was this taken / when was it taken / photo geolocation / geo guessing). Given one or more photos, intake.py does metadata, OCR and reverse image search (Baidu/Yandex) in one command; clues and candidates go on 
+description: Geolocate or chronolocate a photo with tool verified reasoning (where
+  was this taken / when was it taken / photo geolocation / geo guessing). Given one
+  or more photos, intake.py does metadata, OCR and reverse image search (Baidu/Yandex)
+  in one command; clues and candidates go on
 ---
 # geo-sleuth (v2)
 

@@ -1,6 +1,8 @@
 ---
 name: health-review
-description: Use this skill for the user's clinical records and for preparing a clinician visit. Use Fitness Tracking for activity, sleep and training trends, and bring a wearable reading here once it becomes something to raise with a clinician.
+description: Use this skill for the user's clinical records and for preparing a clinician
+  visit. Use Fitness Tracking for activity, sleep and training trends, and bring a
+  wearable reading here once it becomes something to raise with a clinician.
 ---
 # Health Review and Visit Preparation
 

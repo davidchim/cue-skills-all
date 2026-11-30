@@ -1,6 +1,9 @@
 ---
 name: home-search
-description: Start with the area, budget, property needs and timing the user gave, and begin a useful search with them. Ask for more only when it would prevent wasted work or change the choices. Separate firm requirements from preferences a strong home might justify relaxing.
+description: Start with the area, budget, property needs and timing the user gave,
+  and begin a useful search with them. Ask for more only when it would prevent wasted
+  work or change the choices. Separate firm requirements from preferences a strong
+  home might justify relaxing.
 ---
 # Home Search
 

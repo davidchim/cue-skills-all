@@ -1,6 +1,7 @@
 ---
 name: home-control
-description: Find the intended home, room and device and the state the user wants. Similar names can refer to different devices, so resolve any ambiguity before acting.
+description: Find the intended home, room and device and the state the user wants.
+  Similar names can refer to different devices, so resolve any ambiguity before acting.
 ---
 # Home Control
 

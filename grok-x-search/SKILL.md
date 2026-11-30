@@ -1,6 +1,7 @@
 ---
 name: grok-x-search
-description: Use this skill when the user wants current discussion, reactions or claims from X itself, such as reactions to a product, a post, an announcement or an event.
+description: Use this skill when the user wants current discussion, reactions or claims
+  from X itself, such as reactions to a product, a post, an announcement or an event.
 ---
 # X Search via Grok Build
 
