@@ -1,6 +1,9 @@
 ---
 name: workout-planning
-description: Know the user's goal and any injury, condition or clinician restriction before writing a program, and ask once if either is unknown. If they would rather not share health details, keep to general, low risk guidance that does not depend on them.
+description: Know the user's goal and any injury, condition or clinician restriction
+  before writing a program, and ask once if either is unknown. If they would rather
+  not share health details, keep to general, low risk guidance that does not depend
+  on them.
 ---
 # Workout Planning
 

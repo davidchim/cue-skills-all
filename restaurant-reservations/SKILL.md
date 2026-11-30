@@ -1,6 +1,8 @@
 ---
 name: restaurant-reservations
-description: Establish the local date, time window and party size, and search where the restaurant is rather than where the user is now. Search for useful options before asking about optional preferences.
+description: Establish the local date, time window and party size, and search where
+  the restaurant is rather than where the user is now. Search for useful options before
+  asking about optional preferences.
 ---
 # Restaurant Reservations
 

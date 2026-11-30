@@ -1,6 +1,8 @@
 ---
 name: mortgage-comparison
-description: Use the purchase price, down payment, loan purpose, term and rate type the user supplied, and keep missing figures explicit. An advertised rate is not a personalized quote, and a calculator result is not an approval.
+description: Use the purchase price, down payment, loan purpose, term and rate type
+  the user supplied, and keep missing figures explicit. An advertised rate is not
+  a personalized quote, and a calculator result is not an approval.
 ---
 # Mortgage Comparison
 

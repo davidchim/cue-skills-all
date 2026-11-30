@@ -1,6 +1,8 @@
 ---
 name: meeting-follow-up
-description: Identify the meeting by its title, date and attendees, then read its actual notes, transcript or recording. A calendar event or a short summary identifies the meeting but is not a record of what was said.
+description: Identify the meeting by its title, date and attendees, then read its
+  actual notes, transcript or recording. A calendar event or a short summary identifies
+  the meeting but is not a record of what was said.
 ---
 # Meeting Notes and Follow-ups
 

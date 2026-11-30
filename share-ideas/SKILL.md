@@ -1,6 +1,7 @@
 ---
 name: share-ideas
-description: Publish a reusable native Muse Idea only when the user explicitly asks to
+description: Publish a reusable native Muse Idea only when the user explicitly asks
+  to
 ---
 # Share ideas
 

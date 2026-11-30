@@ -1,6 +1,7 @@
 ---
 name: self-awareness
-description: Answer self referential questions from observed files and workspace state, not guesses or training memory.
+description: Answer self referential questions from observed files and workspace state,
+  not guesses or training memory.
 ---
 # Self-Awareness
 

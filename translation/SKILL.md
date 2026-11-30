@@ -1,6 +1,8 @@
 ---
 name: translation
-description: Establish the target language and, when it changes the result, the region, audience and purpose. Portuguese for Brazil differs from Portuguese for Portugal, and Spanish for Mexico differs from Spanish for Spain.
+description: Establish the target language and, when it changes the result, the region,
+  audience and purpose. Portuguese for Brazil differs from Portuguese for Portugal,
+  and Spanish for Mexico differs from Spanish for Spain.
 ---
 # Translation
 

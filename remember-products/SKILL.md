@@ -1,6 +1,8 @@
 ---
 name: remember-products
-description: Save the products a user chooses to named lists, and show them again as product cards without a new search. Each command below runs /opt/hatch/bin/product lists , which indexes the lists in ~/memory/products/INDEX.md .
+description: Save the products a user chooses to named lists, and show them again
+  as product cards without a new search. Each command below runs /opt/hatch/bin/product
+  lists , which indexes the lists in ~/memory/products/INDEX.md .
 ---
 # Remember Products
 

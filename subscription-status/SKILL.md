@@ -1,6 +1,8 @@
 ---
 name: subscription-status
-description: Use this skill only when the user directly asks about their Muse subscription, current plan, usage allowance, tokens, reset timing, or available subscription plans and prices, or to verify information that references the Muse subscription.
+description: Use this skill only when the user directly asks about their Muse subscription,
+  current plan, usage allowance, tokens, reset timing, or available subscription plans
+  and prices, or to verify information that references the Muse subscription.
 ---
 # Subscription Status
 

@@ -1,6 +1,7 @@
 ---
 name: social-content-performance
-description: For post ideas, what to post next, a series or a plan, read Social Publishing and write from there, bringing what you've already found so the ideas build on it.
+description: For post ideas, what to post next, a series or a plan, read Social Publishing
+  and write from there, bringing what you've already found so the ideas build on it.
 ---
 # Social Content Performance
 

@@ -1,6 +1,7 @@
 ---
 name: muse-db
-description: Use muse.db for bounded, read only inspection of database backed Muse records.
+description: Use muse.db for bounded, read only inspection of database backed Muse
+  records.
 ---
 # Database inspection with `muse.db`
 

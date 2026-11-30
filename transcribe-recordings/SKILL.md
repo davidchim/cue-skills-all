@@ -1,6 +1,8 @@
 ---
 name: transcribe-recordings
-description: Use an existing transcript when it meets the request. Otherwise choose an available transcription connector or local model for the required language, accuracy, and privacy.
+description: Use an existing transcript when it meets the request. Otherwise choose
+  an available transcription connector or local model for the required language, accuracy,
+  and privacy.
 ---
 # Transcribe Recordings
 

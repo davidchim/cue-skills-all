@@ -1,6 +1,7 @@
 ---
 name: muse-early-access
-description: The Muse team selects people from the general early access group for early
+description: The Muse team selects people from the general early access group for
+  early
 ---
 # Muse early access
 

@@ -1,6 +1,7 @@
 ---
 name: wearables-comms
-description: Treat "call Alice" as a native phone call the user will speak on, not a conversation Muse conducts.
+description: Treat "call Alice" as a native phone call the user will speak on, not
+  a conversation Muse conducts.
 ---
 # Calls and Texts from Glasses
 

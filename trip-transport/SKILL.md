@@ -1,6 +1,8 @@
 ---
 name: trip-transport
-description: Establish the route, local dates and times, the travelers with children's ages, luggage, any vehicle or bike, and how firm each time is. Use the trip plan and existing confirmations before asking.
+description: Establish the route, local dates and times, the travelers with children's
+  ages, luggage, any vehicle or bike, and how firm each time is. Use the trip plan
+  and existing confirmations before asking.
 ---
 # Trip Transport
 

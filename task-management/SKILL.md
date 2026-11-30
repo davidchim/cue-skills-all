@@ -1,6 +1,7 @@
 ---
 name: task-management
-description: todo.write is your own checklist for the work in front of you. Never put the user's tasks there or read it as their list.
+description: todo.write is your own checklist for the work in front of you. Never
+  put the user's tasks there or read it as their list.
 ---
 # Task Management
 

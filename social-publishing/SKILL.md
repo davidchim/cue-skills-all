@@ -1,6 +1,7 @@
 ---
 name: social-publishing
-description: Identify the account or Page, the audience, the goal of the post and when it should go out. Work from the user's brief, brand voice and existing material.
+description: Identify the account or Page, the audience, the goal of the post and
+  when it should go out. Work from the user's brief, brand voice and existing material.
 ---
 # Social Publishing
 

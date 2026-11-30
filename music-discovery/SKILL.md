@@ -1,6 +1,7 @@
 ---
 name: music-discovery
-description: When the user names a music service that has a connector, use the connector rather than the service's website.
+description: When the user names a music service that has a connector, use the connector
+  rather than the service's website.
 ---
 # Music
 

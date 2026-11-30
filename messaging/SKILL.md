@@ -1,6 +1,8 @@
 ---
 name: messaging
-description: A message sent through a connected account goes out as the user, under their name. Use the service and account the user named, or the one they already use with that person, and ask before switching to another.
+description: A message sent through a connected account goes out as the user, under
+  their name. Use the service and account the user named, or the one they already
+  use with that person, and ask before switching to another.
 ---
 # Messaging Other People
 

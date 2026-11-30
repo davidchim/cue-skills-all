@@ -1,6 +1,7 @@
 ---
 name: smb-product-shots
-description: Only for photos of items, including items a person wears or holds to sell. If
+description: Only for photos of items, including items a person wears or holds to
+  sell. If
 ---
 # Product shots
 

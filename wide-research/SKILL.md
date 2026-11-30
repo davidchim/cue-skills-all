@@ -1,6 +1,7 @@
 ---
 name: wide-research
-description: Coordinate one manager subagent that fans out the same research task across many independent inputs and returns a single normalized result set.
+description: Coordinate one manager subagent that fans out the same research task
+  across many independent inputs and returns a single normalized result set.
 ---
 # Wide Research
 

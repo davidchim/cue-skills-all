@@ -1,6 +1,8 @@
 ---
 name: vps-node-redeploy-safety
-description: Copy the running server config, every UUID, every Reality private key, every certificate, every port and every domain into a local credential file before you run any installer or redeploy command.
+description: Copy the running server config, every UUID, every Reality private key,
+  every certificate, every port and every domain into a local credential file before
+  you run any installer or redeploy command.
 ---
 # Proxy Node Redeploy Safety
 

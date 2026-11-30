@@ -1,6 +1,8 @@
 ---
 name: marketplaces
-description: Establish whether the user wants to buy, sell or value an item, and keep its exact model, condition, included parts, location, budget and whether it will be shipped or collected.
+description: Establish whether the user wants to buy, sell or value an item, and keep
+  its exact model, condition, included parts, location, budget and whether it will
+  be shipped or collected.
 ---
 # Marketplaces
 

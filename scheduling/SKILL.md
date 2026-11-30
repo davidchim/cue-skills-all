@@ -1,6 +1,8 @@
 ---
 name: scheduling
-description: Settle who must attend, how long it runs, the date range, each person's timezone and any hard limits such as working hours, travel time or buffers. Ask once, together, for what you cannot find yourself.
+description: Settle who must attend, how long it runs, the date range, each person's
+  timezone and any hard limits such as working hours, travel time or buffers. Ask
+  once, together, for what you cannot find yourself.
 ---
 # Scheduling
 

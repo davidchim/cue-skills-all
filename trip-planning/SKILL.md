@@ -1,6 +1,9 @@
 ---
 name: trip-planning
-description: Saved travel preferences, when the user has any, live in ~/memory/travel/PROFILE.md : home airports, airlines, cabin, seat, hotel brands and loyalty programs for the user and the people they travel with. Read it before the first planning question, so you plan from what Muse alrea
+description: 'Saved travel preferences, when the user has any, live in ~/memory/travel/PROFILE.md
+  : home airports, airlines, cabin, seat, hotel brands and loyalty programs for the
+  user and the people they travel with. Read it before the first planning question,
+  so you plan from what Muse alrea'
 ---
 # Trip Planning
 

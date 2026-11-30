@@ -1,6 +1,7 @@
 ---
 name: media-library
-description: Find the user's photos in Jarvis's uploaded library or a connected device gallery. The media library CLI covers uploaded photos only.
+description: Find the user's photos in Jarvis's uploaded library or a connected device
+  gallery. The media library CLI covers uploaded photos only.
 ---
 # Media Library
 

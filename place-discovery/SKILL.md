@@ -1,6 +1,8 @@
 ---
 name: place-discovery
-description: Establish the area the task concerns, which is the trip destination when the user is planning travel. Then settle the travel range, timing and the needs that decide the choice, using known context for simple assumptions.
+description: Establish the area the task concerns, which is the trip destination when
+  the user is planning travel. Then settle the travel range, timing and the needs
+  that decide the choice, using known context for simple assumptions.
 ---
 # Place Discovery
 

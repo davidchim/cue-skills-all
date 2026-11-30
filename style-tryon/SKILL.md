@@ -1,6 +1,9 @@
 ---
 name: style-tryon
-description: When the user accepts a try on offer, asks to see or compare items on themselves, or picks a favorite from a try on comparison, follow the try on flow. Read it in the same step as ~/workspace/style tryon/photo.txt , which names their saved photo if they have one.
+description: When the user accepts a try on offer, asks to see or compare items on
+  themselves, or picks a favorite from a try on comparison, follow the try on flow.
+  Read it in the same step as ~/workspace/style tryon/photo.txt , which names their
+  saved photo if they have one.
 ---
 # Style Try-on
 

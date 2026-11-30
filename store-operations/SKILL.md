@@ -1,6 +1,7 @@
 ---
 name: store-operations
-description: Identify the store and the exact product, variant, order or customer before acting, and read its current state first.
+description: Identify the store and the exact product, variant, order or customer
+  before acting, and read its current state first.
 ---
 # Store Operations
 

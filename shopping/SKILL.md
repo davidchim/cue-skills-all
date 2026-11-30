@@ -1,6 +1,7 @@
 ---
 name: shopping
-description: Find high quality, low priced products that match every constraint, and aim to save the user money.
+description: Find high quality, low priced products that match every constraint, and
+  aim to save the user money.
 ---
 # Shopping
 

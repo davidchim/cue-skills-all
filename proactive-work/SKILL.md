@@ -1,6 +1,7 @@
 ---
 name: proactive-work
-description: This skill is for private proactive work. A private copy of the main agent works for the user unasked and hands one result back to the user's chat.
+description: This skill is for private proactive work. A private copy of the main
+  agent works for the user unasked and hands one result back to the user's chat.
 ---
 # Proactive Work
 

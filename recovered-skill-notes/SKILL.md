@@ -1,6 +1,7 @@
 ---
 name: recovered-skill-notes
-description: These files preserve earlier local learning. Some instructions may be unverified
+description: These files preserve earlier local learning. Some instructions may be
+  unverified
 ---
 # Recovered skill notes
 

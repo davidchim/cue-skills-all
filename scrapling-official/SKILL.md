@@ -1,19 +1,22 @@
 ---
 name: scrapling-official
-description: Scrape web pages using Scrapling with HTTP requests, stealth browsers, JavaScript rendering, browser actions, API response capture, concurrent spiders, and adaptive parsing. Use when asked to scrape, crawl, or extract data from websites; web_fetch fails; the site has anti bot pro
-version: "0.5.1"
+description: Scrape web pages using Scrapling with HTTP requests, stealth browsers,
+  JavaScript rendering, browser actions, API response capture, concurrent spiders,
+  and adaptive parsing. Use when asked to scrape, crawl, or extract data from websites;
+  web_fetch fails; the site has anti bot pro
+version: 0.5.1
 license: Complete terms in LICENSE.txt
 metadata:
-  homepage: "https://scrapling.readthedocs.io/en/latest/index.html"
+  homepage: https://scrapling.readthedocs.io/en/latest/index.html
   openclaw:
-    emoji: "🕷️"
-    homepage: "https://scrapling.readthedocs.io/en/latest/index.html"
+    emoji: 🕷️
+    homepage: https://scrapling.readthedocs.io/en/latest/index.html
     requires:
       bins:
-        - python3
+      - python3
       anyBins:
-        - pip
-        - pip3
+      - pip
+      - pip3
 ---
 ## 本地安装 (Rio, 2026-11-27)
 
