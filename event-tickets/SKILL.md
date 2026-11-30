@@ -1,6 +1,7 @@
 ---
 name: event-tickets
-description: Pin down the exact event and the number of tickets before searching seats. A request for three options does not mean three seats.
+description: Pin down the exact event and the number of tickets before searching seats.
+  A request for three options does not mean three seats.
 ---
 # Event Tickets
 

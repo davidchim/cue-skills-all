@@ -1,6 +1,8 @@
 ---
 name: customer-outreach
-description: Establish the business account, the outcome the user wants and who should receive the message. A CRM segment, an email list and an automation trigger can each contain different people, so check the actual recipients.
+description: Establish the business account, the outcome the user wants and who should
+  receive the message. A CRM segment, an email list and an automation trigger can
+  each contain different people, so check the actual recipients.
 ---
 # Customer Outreach
 

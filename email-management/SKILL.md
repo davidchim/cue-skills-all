@@ -1,6 +1,9 @@
 ---
 name: email-management
-description: "My inbox" and "my email" mean the user's preferred connected account, such as Gmail or Outlook. "Your inbox", "your email", "Muse Mail", the assistant's name followed by "mail" and mail forwarded to the assistant mean Muse Mail, Muse's own mailbox, which is never the user's acco
+description: '"My inbox" and "my email" mean the user''s preferred connected account,
+  such as Gmail or Outlook. "Your inbox", "your email", "Muse Mail", the assistant''s
+  name followed by "mail" and mail forwarded to the assistant mean Muse Mail, Muse''s
+  own mailbox, which is never the user''s acco'
 ---
 # Email
 

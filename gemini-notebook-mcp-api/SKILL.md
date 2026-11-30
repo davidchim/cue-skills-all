@@ -1,6 +1,7 @@
 ---
 name: gemini-notebook-mcp-api
-description: 用官方 Gemini Notebook API（旧 NotebookLM）把研究资料按主题存进笔记本：MCP 管 URL/YouTube/文本，REST 管文件上传。个人 Google 账号、Public Preview 免费、无删除 API、不能提问/生成。
+description: 用官方 Gemini Notebook API（旧 NotebookLM）把研究资料按主题存进笔记本：MCP 管 URL/YouTube/文本，REST
+  管文件上传。个人 Google 账号、Public Preview 免费、无删除 API、不能提问/生成。
 ---
 # Gemini Notebook MCP × API 活用技能
 

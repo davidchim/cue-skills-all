@@ -1,6 +1,8 @@
 ---
 name: documents
-description: Start from the user's question or audience. Find the existing file before making another copy, and keep its format, comments and collaboration features when the task depends on them.
+description: Start from the user's question or audience. Find the existing file before
+  making another copy, and keep its format, comments and collaboration features when
+  the task depends on them.
 ---
 # Documents
 

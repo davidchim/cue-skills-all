@@ -1,8 +1,10 @@
 ---
 name: all-skills
-description: One skill holding 79 sub-skills: shopping, flights, hotels, groceries, email, calendar, documents, repairs, coding, proxy nodes, X/Twitter research, video making, finance, health, travel planning and more. Use when any of these tasks comes up; the agent reads only the matching sub-skill folder.
+description: 'One skill holding 79 sub-skills: shopping, flights, hotels, groceries,
+  email, calendar, documents, repairs, coding, proxy nodes, X/Twitter research, video
+  making, finance, health, travel planning and more. Use when any of these tasks comes
+  up; the agent reads only the matching sub-skill folder.'
 ---
-
 # All Skills (79 in one)
 
 This skill is a router. It holds 79 sub-skills, one folder each, in this same directory. Each sub-skill is a single self-contained `SKILL.md` (its references and scripts are inlined inside it).

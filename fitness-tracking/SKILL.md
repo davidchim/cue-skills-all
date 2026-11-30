@@ -1,6 +1,9 @@
 ---
 name: fitness-tracking
-description: Use this skill to understand activity, training, sleep, recovery and body measurements over time. Use Workout Planning to design or change sessions, and Health Review and Visit Preparation for clinical records or a summary for a clinician.
+description: Use this skill to understand activity, training, sleep, recovery and
+  body measurements over time. Use Workout Planning to design or change sessions,
+  and Health Review and Visit Preparation for clinical records or a summary for a
+  clinician.
 ---
 # Fitness Tracking
 

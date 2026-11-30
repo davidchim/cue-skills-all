@@ -1,6 +1,9 @@
 ---
 name: forget
-description: Distinguish forgetting personal information from cancelling a task. Treat forgetting as cleanup across Muse rather than an edit to one memory note. The information can also live in conversation history, other notes, preferences, goals, scheduled work, created items, search result
+description: Distinguish forgetting personal information from cancelling a task. Treat
+  forgetting as cleanup across Muse rather than an edit to one memory note. The information
+  can also live in conversation history, other notes, preferences, goals, scheduled
+  work, created items, search result
 ---
 # Forgetting Personal Information
 

@@ -1,6 +1,9 @@
 ---
 name: code-video-making
-description: Build short videos with code from 14 free tools in the 2026 11 29 post by AI樱木 (x.com/0xSilver_Time/status/2126925940173553702). All 14 repos were verified against the GitHub API on 2026 11 30. Star counts below are from that day and will drift.
+description: Build short videos with code from 14 free tools in the 2026 11 29 post
+  by AI樱木 (x.com/0xSilver_Time/status/2126925940173553702). All 14 repos were verified
+  against the GitHub API on 2026 11 30. Star counts below are from that day and will
+  drift.
 ---
 # Code Video Making
 

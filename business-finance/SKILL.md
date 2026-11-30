@@ -1,6 +1,8 @@
 ---
 name: business-finance
-description: Identify the company, currency, accounting period and whether the books use cash or accrual accounting. When a broad question leaves these open, ask for them together in one message.
+description: Identify the company, currency, accounting period and whether the books
+  use cash or accrual accounting. When a broad question leaves these open, ask for
+  them together in one message.
 ---
 # Bookkeeping and Invoicing
 

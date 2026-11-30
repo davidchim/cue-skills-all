@@ -1,6 +1,9 @@
 ---
 name: generate-podcast
-description: Run /opt/hatch/bin/remote storage publishing status before offering or planning publication. If available is false, do not publish, migrate or restore a feed, show subscription links, or schedule publishing. Existing feeds and earlier publishing instructions do not override this 
+description: Run /opt/hatch/bin/remote storage publishing status before offering or
+  planning publication. If available is false, do not publish, migrate or restore
+  a feed, show subscription links, or schedule publishing. Existing feeds and earlier
+  publishing instructions do not override this
 ---
 # Podcast Production
 

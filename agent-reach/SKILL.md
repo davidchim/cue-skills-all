@@ -1,6 +1,6 @@
 ---
 name: agent-reach
-description: Read only CLI for searching/reading platforms: GitHub, YouTube, Bilibili,
+description: 'Read only CLI for searching/reading platforms: GitHub, YouTube, Bilibili,'
 ---
 # Agent Reach (installed 2026-10-26, v1.6.0; upgraded to 1.6.1 on 2026-11-27 by user order "升级")
 

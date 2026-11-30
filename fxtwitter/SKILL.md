@@ -1,6 +1,7 @@
 ---
 name: fxtwitter
-description: 1. FxTwitter（主力） ： https://api.fxtwitter.com/2/status/{id} ，通。正文全文、作者、点赞 73 / 回复 26 / 转发 10 / 浏览 9093 全有； /2/thread/{id} 、 /2/conversation/{id} 读楼层也通。
+description: 1. FxTwitter（主力） ： https://api.fxtwitter.com/2/status/{id} ，通。正文全文、作者、点赞
+  73 / 回复 26 / 转发 10 / 浏览 9093 全有； /2/thread/{id} 、 /2/conversation/{id} 读楼层也通。
 ---
 # FxTwitter / FxEmbed — 免登录读 X 帖子
 

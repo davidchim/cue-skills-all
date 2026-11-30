@@ -1,6 +1,9 @@
 ---
 name: flight-tracking
-description: Identify the operating carrier, flight number, local departure date and airports from the request, memory or an authorized confirmation. Codeshares, repeated flight numbers and local dates make a flight number alone ambiguous. Use Flight Booking when the user is choosing a new fl
+description: Identify the operating carrier, flight number, local departure date and
+  airports from the request, memory or an authorized confirmation. Codeshares, repeated
+  flight numbers and local dates make a flight number alone ambiguous. Use Flight
+  Booking when the user is choosing a new fl
 ---
 # Flight Tracking
 

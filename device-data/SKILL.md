@@ -1,6 +1,7 @@
 ---
 name: device-data
-description: Read cached contacts and calendar events directly from Muse storage, without
+description: Read cached contacts and calendar events directly from Muse storage,
+  without
 ---
 # Device Data
 

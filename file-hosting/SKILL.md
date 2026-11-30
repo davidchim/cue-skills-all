@@ -1,6 +1,8 @@
 ---
 name: file-hosting
-description: Work out who needs the file, for how long and whether they will edit it. If only the user needs it, the chat file link or the Library download is enough, as ~/docs/files and library.md explains.
+description: Work out who needs the file, for how long and whether they will edit
+  it. If only the user needs it, the chat file link or the Library download is enough,
+  as ~/docs/files and library.md explains.
 ---
 # File Hosting
 

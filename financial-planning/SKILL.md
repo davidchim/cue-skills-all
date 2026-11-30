@@ -1,6 +1,8 @@
 ---
 name: financial-planning
-description: Start with the decision the user faces, such as how much to save, whether a purchase is affordable or which debt to pay down first. Establish the period, currency and accounts involved.
+description: Start with the decision the user faces, such as how much to save, whether
+  a purchase is affordable or which debt to pay down first. Establish the period,
+  currency and accounts involved.
 ---
 # Financial Planning
 

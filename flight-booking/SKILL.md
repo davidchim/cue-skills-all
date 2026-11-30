@@ -1,6 +1,9 @@
 ---
 name: flight-booking
-description: Saved travel preferences, when the user has any, live in ~/memory/travel/PROFILE.md : home airports, airlines, cabin, seat, stops and loyalty programs for the user and the people they travel with<! travel browser preapproval only:start , and how they pay on an airline's site, wit
+description: 'Saved travel preferences, when the user has any, live in ~/memory/travel/PROFILE.md
+  : home airports, airlines, cabin, seat, stops and loyalty programs for the user
+  and the people they travel with<! travel browser preapproval only:start , and how
+  they pay on an airline''s site, wit'
 ---
 # Flight Booking
 

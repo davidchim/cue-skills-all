@@ -1,6 +1,9 @@
 ---
 name: advertising-campaigns
-description: Identify the business, what's advertised and the result the advertiser needs, such as sales, leads, bookings, messages, visits or awareness. Ask for missing facts about the offering together, and take them from the advertiser or a verified source, not from the business category, 
+description: Identify the business, what's advertised and the result the advertiser
+  needs, such as sales, leads, bookings, messages, visits or awareness. Ask for missing
+  facts about the offering together, and take them from the advertiser or a verified
+  source, not from the business category,
 ---
 # Advertising Campaigns
 

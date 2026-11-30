@@ -1,6 +1,8 @@
 ---
 name: gemini-api-cli
-description: 上游 Skill：google gemini/gemini skills 的 skills/gemini api cli/SKILL.md（2026 11 27 取回，12,710 字节），正文原样附在下面。v0.5.0 的二进制里还没有 install skill 命令（那是 main 分支未发版的功能），所以 Skill 是手动装的。
+description: 上游 Skill：google gemini/gemini skills 的 skills/gemini api cli/SKILL.md（2026
+  11 27 取回，12,710 字节），正文原样附在下面。v0.5.0 的二进制里还没有 install skill 命令（那是 main 分支未发版的功能），所以
+  Skill 是手动装的。
 ---
 # gemini-api-cli（本地接线，Rio，2026-11-27）
 

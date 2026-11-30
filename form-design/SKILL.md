@@ -1,6 +1,8 @@
 ---
 name: form-design
-description: This skill covers what to ask, how to ask it and how to read the answers. The tool that holds the form, whether a form service or a Muse artifact, builds it.
+description: This skill covers what to ask, how to ask it and how to read the answers.
+  The tool that holds the form, whether a form service or a Muse artifact, builds
+  it.
 ---
 # Form Design
 
